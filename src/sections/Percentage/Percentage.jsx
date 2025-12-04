@@ -27,7 +27,7 @@ const Percentage = () => {
       </div>
       {/* second section */}
       <div className="col-span-4">
-        <Image src="/mainbottle-removebg-preview.png" alt="" width={800} height={580} className="h-[530px] w-[550px] object-cover rotate-12"/>
+        <Image src="/middlebottle.png" alt="" width={800} height={580} className="h-[550px] w-[550px]  rotate-12"/>
       </div>
       {/* third section */}
       <div className="border col-span-4 p-4">
