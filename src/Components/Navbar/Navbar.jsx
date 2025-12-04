@@ -2,7 +2,7 @@ import React from "react";
 
 const Navbar = () => {
   return (
-    <section className="">
+    <section className="fixed top-0 left-0 w-full bg-white/20 backdrop-blur-lg z-50 text-green-600">
       <div className="flex items-center justify-between  py-4  px-9">
         <h1 className="text-3xl font-bold uppercase">sparkora</h1>
 

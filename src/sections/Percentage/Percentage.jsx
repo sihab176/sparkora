@@ -1,13 +1,17 @@
+
 import Image from "next/image";
 import React from "react";
 
 const Percentage = () => {
+
+
   return (
-    <section className="grid grid-cols-12 max-w-7xl mx-auto py-28 ">
+    <section id="bottleSection" className="grid grid-cols-12 max-w-7xl mx-auto py-28 ">
+      {/* first section */}
       <div className="col-span-4">
         <h4 className="text-xl mb-4">𝔘𝔫𝔩𝔦𝔪𝔦𝔱𝔢𝔡 𝔯𝔢𝔩𝔢𝔞𝔰𝔢</h4>
         <h1
-        className="
+          className="
         uppercase text-8xl font-extrabold 
         bg-[url('/texture.png')] 
         bg-cover bg-center 
@@ -26,8 +30,15 @@ const Percentage = () => {
         </button>
       </div>
       {/* second section */}
-      <div className="col-span-4">
-        <Image src="/middlebottle.png" alt="" width={800} height={580} className="h-[550px] w-[550px]  rotate-12"/>
+      <div className=" col-span-4">
+        <Image
+          id="bottle"
+          src="/middlebottle.png"
+          alt=""
+          width={800}
+          height={580}
+          className="h-[550px] w-[550px] rotate-10 "
+        />
       </div>
       {/* third section */}
       <div className="border col-span-4 p-4">
